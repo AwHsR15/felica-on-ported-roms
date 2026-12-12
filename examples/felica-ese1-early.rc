@@ -1,0 +1,4 @@
+# Start the FeliCa eSE1 HAL as soon as the NFC HAL runs, before com.android.se lists terminals.
+# Service and property names are the razr 50 ultra (ST NFC) ones; use your device's.
+on property:init.svc.st_nfc_aidl_service=running && property:ro.vendor.hw.felica=true
+    start vendor.secure_element

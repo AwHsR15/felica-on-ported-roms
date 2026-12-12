@@ -1,0 +1,18 @@
+# never commit vendor binaries, images, keys or device data
+*.apk
+*.apks
+*.jar
+*.dex
+*.img
+*.zip
+*.jks
+*.keystore
+*.idsig
+*.bin
+backup*/
+logs/
+out/
+build/
+__pycache__/
+*.pyc
+*.bak*
